@@ -27,7 +27,7 @@ _We have updated the repos to work with Sepolia due to Rinkeby and Kovan being s
 # [Testnet Faucets](https://faucets.chain.link)
 
 Main Faucet:<a href="https://faucets.chain.link" target="_blank"> https://faucets.chain.link</a>
-Backup Faucet:<a href="https://sepoliafaucet.com/" target="_blank"> https://sepoliafaucet.com/</a>
+Backup Faucet:<a href="https://sepoliafaucet.com/" target="_blank"> [https://sepoliafaucet.com/](https://cloud.google.com/application/web3/faucet/ethereum/sepolia)</a>
 
 > ⚠️ All code associated with this course is for demo purposes only. They have not been audited and should not be considered production ready. Please use at your own risk.
 
